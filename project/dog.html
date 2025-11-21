@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dog</title>
+    <style>
+     
+body {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    background: #f8f8f8;
+    font-family: Arial, sans-serif;
+}
+
+
+#breed {
+    padding: 10px 15px;
+    width: 250px;
+    font-size: 16px;
+    border: 2px solid #ccc;
+    border-radius: 8px;
+    outline: none;
+    transition: 0.2s;
+}
+
+
+#breed:focus {
+    border-color: #4a90e2;
+}
+
+
+#dogimg {
+    margin-top: 20px;
+    width: 300px;
+    height: auto;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+    display: none; /* hidden until loaded */
+}
+
+button {
+    margin-top: 10px;
+    padding: 10px 20px;
+    background: #4a90e2;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+button:hover {
+    background: #3578c8;
+}
+  
+    </style>
+</head>
+<body>
+    <input type="text" placeholder="Enter the breed name" id="breed">
+    <button type="button" onclick="fetchData()">Enter</button>
+    
+
+    <img alt="Dog img" id="dogimg">
+<script src="dog.js"></script>
+</body>
+</html>
